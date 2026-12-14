@@ -50,8 +50,7 @@ PowerShell scripts I ran to set up new staff and student PCs at Labette Communit
 - **CompTIA Security+** — April 2026
 - **Microsoft AZ-104 (Azure Administrator)** — currently studying
 - **Cisco CCNA 200-301** — next, after AZ-104
-- **Labette Community College** — Associate of General Studies, in progress
-- **Western Governors University** — Cybersecurity coursework, one semester
+- **Labette Community College** — Associate of General Studies, expected August 2027
 
 ---
 
