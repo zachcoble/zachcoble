@@ -43,7 +43,7 @@ PowerShell scripts I ran to set up new staff and student PCs at Labette Communit
 **Deployment** — PowerShell scripting, WinGet, Clonezilla, Windows Update, patch management, BIOS/UEFI, Secure Boot<br>
 **Linux and virtualization** — RHEL, Fedora, Debian, SSH, Proxmox VE, LXC, Docker Compose, SELinux, Bash scripting<br>
 **On-prem infrastructure**<br>
-**AI tools** — Grok Bot, ChatGPT, Astra
+**AI tools** — Grok Bot, ChatGPT, Claude
 
 ## Certifications and education
 
