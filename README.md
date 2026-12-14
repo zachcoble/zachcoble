@@ -1,6 +1,22 @@
 <img src="assets/portfolio-header.svg" width="100%" alt="Zach Coble — Linux, networks, infrastructure and automation" />
 
-I build practical IT tools and document the systems behind them. Explore my homelab, Windows and Linux automation, and work on local AI workflows.
+I'm an IT Technician at Labette Community College with a background in enterprise IT support, networking, systems administration, and telecommunications.
+
+CompTIA Security+ certified, I'm developing deeper expertise in cloud infrastructure, Linux administration, network engineering, and AI-powered automation. I maintain a self-hosted homelab where I experiment with virtualization, remote access, infrastructure services, and AI integrations.
+
+My long-term focus is cloud engineering, AI infrastructure, and site reliability engineering.
+
+**Currently studying:** Microsoft AZ-104 — Azure Administrator  
+**Up next:** Cisco CCNA 200-301
+
+## Experience
+
+- **IT Technician**, Labette Community College — Jun 2026 to present
+  Windows deployment and imaging, Active Directory, network troubleshooting and cabling, PowerShell automation, and Google Workspace admin.
+- **Tier 1 Helpdesk Technician**, Craw-Kan ISP — Aug 2024 to Jun 2026
+  Connectivity troubleshooting: DNS, DHCP, Wi-Fi, and router/ONT provisioning.
+- **Phone Sales and Technical Support**, Verizon — May 2022 to Mar 2023
+  Mobile device setup, connectivity troubleshooting, and account configuration.
 
 ## Selected projects
 
@@ -8,36 +24,38 @@ I build practical IT tools and document the systems behind them. Explore my home
 
 [![Illustrative homelab architecture: private access, Proxmox, services and monitoring](assets/portfolio-homelab.svg)](https://github.com/zachcoble/homelab)
 
-My self-hosted infrastructure notebook: Proxmox virtualization, Jellyfin media streaming, private access through Tailscale, and service monitoring.
+My self-hosted lab that I run day to day: Proxmox VE with Debian VMs and LXC containers, Nextcloud, Jellyfin and Pi-hole, and private admin access through Tailscale and a self-hosted RustDesk relay with no public port forwarding.
 
-**Proxmox · Linux · Tailscale · n8n · Jellyfin · Nextcloud · Pi-hole**<br>
+**Proxmox · Linux · Tailscale · RustDesk · Jellyfin · Nextcloud · Pi-hole**<br>
 [Explore the homelab →](https://github.com/zachcoble/homelab)
 
-### PC Inventory Toolkit
+### PC Setup Scripts (PowerShell)
 
-[![Illustrative workflow: Windows and Linux hardware queries produce reports for review](assets/portfolio-inventory.svg)](https://github.com/zachcoble/pc-inventory-toolkit)
+PowerShell scripts I ran to set up new staff and student PCs at Labette Community College. They handled the setup steps for me, so I didn't have to do each one by hand.
 
-Hardware inventory built around a practical question: what information do I need to order a compatible replacement or upgrade? Windows and Linux scripts, structured reports, and a parts-ordering field guide.
+**PowerShell**
 
-**PowerShell · Bash · CIM/WMI · Linux hardware tools**<br>
-[View the toolkit →](https://github.com/zachcoble/pc-inventory-toolkit)
+## Tools and skills
 
-### Personal AI OS · In progress
+**Networking** — TCP/IP, DNS, DHCP, LAN/WAN, switching, PoE, VPN, Wi-Fi, Cat6, router/ONT provisioning, Tailscale<br>
+**Security** — Malwarebytes endpoint investigation, private remote access<br>
+**Windows and identity** — Active Directory, Windows Server, Windows 10/11, RDP, NTFS permissions, Google Workspace Admin<br>
+**Deployment** — PowerShell scripting, WinGet, Clonezilla, Windows Update, patch management, BIOS/UEFI, Secure Boot<br>
+**Linux and virtualization** — RHEL, Fedora, Debian, SSH, Proxmox VE, LXC, Docker Compose, SELinux, Bash scripting<br>
+**AI tools** — Grok Bot, ChatGPT, Astra
 
-![Illustrative local workflow: tasks and notes, local storage, selected context, and a manual handoff](assets/portfolio-ai-os.svg)
+## Certifications and education
 
-A local workspace for tasks, notes, shortcuts, backups, and manually prepared AI handoffs. Private implementation; automatic AI integrations are still in development.
-
-**Python · SQLite · HTML/CSS · JavaScript**
-
-## Tools I build with
-
-**Infrastructure** — Proxmox, Linux, Tailscale<br>
-**Automation** — PowerShell, Bash, n8n<br>
-**Local applications** — Python, SQLite, JavaScript
+- **CompTIA Security+** — April 2026
+- **Microsoft AZ-104 (Azure Administrator)** — currently studying
+- **Cisco CCNA 200-301** — next, after AZ-104
+- **Labette Community College** — Associate of General Studies, in progress
+- **Western Governors University** — Cybersecurity coursework, one semester
 
 ---
 
-Interested in Linux administration, networking, infrastructure engineering, data center operations, and useful automation.
+**Connect:** [LinkedIn](https://linkedin.com/in/zach-coble-4b40031ba) · [X @ZachCoble](https://x.com/ZachCoble)
+
+Interested in cloud engineering, AI infrastructure, and site reliability roles.
 
 <sub>Project diagrams are illustrative; operational configuration and personal data stay private.</sub>
