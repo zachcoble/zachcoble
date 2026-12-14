@@ -39,9 +39,10 @@ PowerShell scripts I ran to set up new staff and student PCs at Labette Communit
 
 **Networking** — TCP/IP, DNS, DHCP, LAN/WAN, switching, PoE, VPN, Wi-Fi, Cat6, router/ONT provisioning, Tailscale<br>
 **Security** — Malwarebytes endpoint investigation, private remote access<br>
-**Windows and identity** — Active Directory, Windows Server, Windows 10/11, RDP, NTFS permissions, Google Workspace Admin<br>
+**Windows and identity** — On-premises Active Directory (hands-on experience), Microsoft Entra ID (currently learning), Windows Server, Windows 10/11, RDP, NTFS permissions, Google Workspace Admin<br>
 **Deployment** — PowerShell scripting, WinGet, Clonezilla, Windows Update, patch management, BIOS/UEFI, Secure Boot<br>
 **Linux and virtualization** — RHEL, Fedora, Debian, SSH, Proxmox VE, LXC, Docker Compose, SELinux, Bash scripting<br>
+**On-prem infrastructure**<br>
 **AI tools** — Grok Bot, ChatGPT, Astra
 
 ## Certifications and education
